@@ -3,10 +3,7 @@ locale: "en-US"
 title: "Sitebase"
 title_separator: "-"
 email: wim@sitebase.be
-description: > # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+description: "Blog of Wim Mostmans, co-founder and CTO of Ambassify, web developer, open source contributor and electronics enthusiast."
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://www.sitebase.be" # the base hostname & protocol for your site
 disqus_shortname: sitebase
